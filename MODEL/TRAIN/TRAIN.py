@@ -1,7 +1,7 @@
 from ultralytics import YOLO
 
 model = YOLO('yolov8n.pt')
- 
+#hrllo 
 
 results = model.train(
    data="C:/Users/Pc/Desktop/miniproject/MODEL/TRAIN/data/openclosedds/data.yaml",
